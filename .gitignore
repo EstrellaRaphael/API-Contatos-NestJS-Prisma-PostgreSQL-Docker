@@ -1,0 +1,36 @@
+# Dependências
+node_modules
+
+# Variáveis de ambiente (nunca commitar — contém senhas e segredos)
+.env
+.env.*
+!.env.example
+
+# Build compilado
+dist
+
+# Prisma client gerado
+/generated/prisma
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores e IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Testes
+coverage
+
+.claude
